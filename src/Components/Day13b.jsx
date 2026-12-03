@@ -148,16 +148,16 @@ const Finalpractice = () => {
                     <option value="HTML">HTML</option>
                 </select>
 
-                <button type="submit">
+               
+                {editIndex===null? <button type="submit">
                     Add Student
-                </button>
-
-                {editIndex !== null && (
-                    <button onClick={handleUpdate}>Update Student </button>
+                </button>:
+ (
+                    <button type="submit" onClick={handleUpdate}>Update Student </button>
                 )}
 
 
-                <button onClick={handleReset}>Reset Student </button>
+                <button type="submit"  onClick={handleReset}>Reset Student </button>
 
             </form>
 

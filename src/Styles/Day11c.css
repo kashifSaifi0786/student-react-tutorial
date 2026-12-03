@@ -1,0 +1,141 @@
+/* Main Container */
+.student-form {
+    width: 450px;
+    margin: 40px auto;
+    padding: 25px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.student-form h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Form */
+.student-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Labels */
+.student-form label {
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+/* Input and Select */
+.student-form input:not([type="radio"]):not([type="checkbox"]),
+.student-form select,
+.student-form textarea {
+    width: 100%;
+    padding: 9px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Radio and Checkbox */
+.student-form input[type="radio"],
+.student-form input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+/* Options */
+.student-form .options {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.student-form .options label {
+    font-weight: normal;
+}
+
+/* Textarea */
+.student-form textarea {
+    height: 80px;
+    resize: vertical;
+}
+
+/* Error Messages */
+.student-form p {
+    color: red;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Character Count */
+.student-form .count {
+    color: gray;
+    text-align: right;
+}
+
+/* Buttons */
+.student-form .buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.student-form button {
+    padding: 10px 15px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.student-form button[type="button"] {
+    background-color: gray;
+}
+
+.student-form button:hover {
+    opacity: 0.85;
+}
+
+/* Student Table */
+.student-form .student-table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+.student-form .student-table th,
+.student-form .student-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.student-form .student-table th {
+    background-color: #2563eb;
+    color: white;
+}
+
+.student-form .student-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Edit Button */
+.student-form .edit-btn {
+    background-color: green;
+}
+
+/* Delete Button */
+.student-form .delete-btn {
+    background-color: red;
+}
+
+
+.error {
+    color: red;
+    font-size: 13px;
+    margin: 5px 0;
+}

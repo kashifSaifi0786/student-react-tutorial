@@ -6,6 +6,7 @@ const Navbar = () => {
       <h2>My E-commerce Store</h2>
 
       <div>
+        <Link to="/dashboard">Dashboard</Link>
         <Link to="/">Home</Link>
 
         <Link to="/products/Electronics">Electronics</Link>

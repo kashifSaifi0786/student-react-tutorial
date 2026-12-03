@@ -1,4 +1,5 @@
 import { useNavigate } from "react-router-dom";
+import Button from "./Button";
 
 const ProductCard = ({ product }) => {
   const navigate = useNavigate();
@@ -15,7 +16,7 @@ const ProductCard = ({ product }) => {
 
       <p>Category: {product.category}</p>
 
-      <button onClick={handleViewDetails}>View Details</button>
+      <Button onClick={handleViewDetails}>View Details</Button>
     </div>
   );
 };

@@ -2,6 +2,7 @@ import products from "../data/product";
 import ProductCard from "../components/ProductCard";
 import CategoryCard from "../components/CategoryCard";
 import { useState } from "react";
+import Input from "../components/Input";
 
 const Home = () => {
   const categories = ["Electronics", "Fashion", "Shoes"];
@@ -41,7 +42,7 @@ const Home = () => {
         ))}
       </div>
 
-      <input
+      <Input
         type="text"
         placeholder="Search products..."
         value={search}

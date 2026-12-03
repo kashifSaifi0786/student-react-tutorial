@@ -24,10 +24,17 @@
 // export default App;
 
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
 import ProductList from "./pages/ProductList";
 import ProductDetails from "./pages/ProductDetails";
-import Navbar from "./components/Navbar";
+
+import DashboardLayout from "./pages/dashboard/DashboardLayout";
+import DashboardHome from "./pages/dashboard/DashboardHome";
+import Profile from "./pages/dashboard/Profile";
+import Orders from "./pages/dashboard/Orders";
+import Settings from "./pages/dashboard/Settings";
+
 import "./App.css";
 function App() {
   return (
@@ -40,6 +47,16 @@ function App() {
         <Route path="/products/:category" element={<ProductList />} />
 
         <Route path="/product/:id" element={<ProductDetails />} />
+
+        <Route path="/dashboard" element={<DashboardLayout />}>
+          <Route index element={<DashboardHome />} />
+
+          <Route path="profile" element={<Profile />} />
+
+          <Route path="orders" element={<Orders />} />
+
+          <Route path="settings" element={<Settings />} />
+        </Route>
       </Routes>
     </BrowserRouter>
   );

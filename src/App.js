@@ -1,4 +1,4 @@
-import "./Styles/App.css";
+// import "./Styles/App.css";
 import Day2a from "./Components/Day2a";
 import Day2b from "./Components/Day2b";
 import Product from "./Components/Day3a";
@@ -29,7 +29,17 @@ import Parent from "./Components/Cp.jsx";
 import Reference from "./Components/UseRef.js";
 import ControlledForm from "./Components/Day11a.jsx";
 import StudentRegistration from "./Components/Day11b.jsx";
-import StudentForm from "./Components/Day11b.jsx";
+import StudentForm from "./Components/Day12a.jsx";
+import Mydata from "./Components/Day12b.jsx";
+import DigitalClock from "./Components/Day12c.jsx";
+import FetchApi from "./Components/Day12d.jsx";
+import PersistsTodo from "./Components/Day13a.jsx";
+import Finalpractice from "./Components/Day13b.jsx";
+// import FormPractice from "./Components/FormPractice.jsx";
+import Get from "./Components/API/Get.js";
+// import BookManagement from "./Components/BookManagement.js";
+import AddProduct from "./Components/API/Post.js";
+import GetPost from "./Components/API/Get+Post.js";
 
 const App = () => {
   // const products = [
@@ -42,7 +52,16 @@ const App = () => {
 
   return (
     <div>
+      <GetPost />
+      {/* <AddProduct /> */}
+      {/* <BookManagement /> */}
+      {/* <Get /> */}
+      {/* <FormPractice /> */}
+      {/* <Finalpractice /> */}
+      {/* <FetchApi /> */}
+      {/* <Mydata /> */}
       {/* <StudentRegistration /> */}
+
       {/* <Parent /> */}
       {/* <Character /> */}
       {/* <TwoComponents /> */}
@@ -106,7 +125,11 @@ const App = () => {
 
       {/* <ControlledForm /> */}
 
-      <StudentForm />
+      {/* <StudentForm /> */}
+
+      {/* <DigitalClock /> */}
+
+      {/* <PersistsTodo /> */}
     </div>
   );
 };
