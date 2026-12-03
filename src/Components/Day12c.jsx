@@ -19,6 +19,9 @@ const DigitalClock = () => {
             setTime(new Date().toLocaleTimeString());
         }, 1000);
 
+
+
+
         return () => {
             clearInterval(timer);
         };
@@ -52,3 +55,7 @@ const DigitalClock = () => {
 };
 
 export default DigitalClock;
+
+
+
+

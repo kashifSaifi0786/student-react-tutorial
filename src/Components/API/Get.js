@@ -25,25 +25,6 @@ const Get = () => {
     };
 
     getProducts();
-
-    // fetch("https://dummyjson.com/products")
-    //   .then((response) => {
-    //     if (!response.ok) {
-    //       throw new Error("Something went wrong");
-    //     }
-
-    //     return response.json();
-    //   })
-
-    //   .then((data) => {
-    //     setProducts(data.products);
-    //     setLoading(false);
-    //   })
-
-    //   .catch((error) => {
-    //     setError(error.message);
-    //     setLoading(false);
-    //   });
   }, []);
 
   if (loading) {
