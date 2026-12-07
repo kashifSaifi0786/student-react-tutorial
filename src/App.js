@@ -37,9 +37,14 @@ import PersistsTodo from "./Components/Day13a.jsx";
 import Finalpractice from "./Components/Day13b.jsx";
 // import FormPractice from "./Components/FormPractice.jsx";
 import Get from "./Components/API/Get.js";
-// import BookManagement from "./Components/BookManagement.js";
+import BookManagement from "./Components/BookManagement.jsx";
 import AddProduct from "./Components/API/Post.js";
 import GetPost from "./Components/API/Get+Post.js";
+import PutProduct from "./Components/API/Put.js";
+import PatchProduct from "./Components/API/Patch.js";
+import DeleteProduct from "./Components/API/Delete.js";
+import ApiError from "./Components/API/ApiError.js";
+import ApiCRUD from "./Components/API/ApiCrud.js";
 
 const App = () => {
   // const products = [
@@ -52,7 +57,12 @@ const App = () => {
 
   return (
     <div>
-      <GetPost />
+      <ApiCRUD />
+      {/* <ApiError /> */}
+      {/* <DeleteProduct /> */}
+      {/* <PatchProduct /> */}
+      {/* <PutProduct /> */}
+      {/* <GetPost /> */}
       {/* <AddProduct /> */}
       {/* <BookManagement /> */}
       {/* <Get /> */}

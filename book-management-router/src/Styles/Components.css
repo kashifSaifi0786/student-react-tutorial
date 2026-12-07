@@ -1,0 +1,16 @@
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.filter-section input,
+.filter-section select {
+  width: 100%;
+  margin: 0;
+}

@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 
 const Get = () => {
   const [products, setProducts] = useState([]);
-  const [loading, setLoading] = useState("true");
+  const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
 
   useEffect(() => {
@@ -20,6 +20,8 @@ const Get = () => {
         setLoading(false);
       } catch (error) {
         setError(error.message);
+        setLoading(false);
+      } finally {
         setLoading(false);
       }
     };
